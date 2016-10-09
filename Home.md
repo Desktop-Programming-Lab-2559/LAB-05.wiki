@@ -103,6 +103,7 @@
 
 ## แบบฝึกหัด จงระบุ output ของบรรทัดคำสั่งต่อไปนี้
 
+```csharp
 1.  string name = "Hello";
     Console.WriteLine(String.Format("{0} there. I said {0}! {0}???", name));
 2.    Console.WriteLine("{2:d} {0:d} {1:d}", 1, 2, 3);
@@ -122,3 +123,4 @@
       for(i = 1; i < 10; i++) 
           Console.WriteLine("{0}\t{1}\t{2}", i, i*i, i*i*i); 
 15.    Console.WriteLine("{0:#.###}.", 1234.56789);
+```
